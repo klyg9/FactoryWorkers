@@ -18,6 +18,12 @@ int main() {
 
     std::cout << "\n=== Production Worker ===\n";
     worker.print();
+    // Test night-shift ProductionWorker
+    ProductionWorker nightWorker(
+        "Luis Rivera", "E105", "2022-08-10", 2, 25.75);
+
+    std::cout << "\n=== Night Shift Worker ===\n";
+    nightWorker.print();
 
     // Test ShiftSupervisor
     ShiftSupervisor supervisor(
@@ -252,6 +258,22 @@ int main() {
     std::cout << "Attended hours after: "
               << leader.getAttendedHours() << '\n';
 
+    // Test successful setter updates
+    std::cout << "\n=== Successful Setter Test ===\n";
+
+    employee.setName("Maya Johnson");
+    worker.setHourlyRate(24.50);
+    supervisor.setAnnualBonus(6000);
+    leader.setMonthlyBonus(650);
+
+    std::cout << "Updated employee name: "
+              << employee.getName() << '\n';
+    std::cout << "Updated hourly rate: $"
+              << worker.getHourlyRate() << '\n';
+    std::cout << "Updated annual bonus: $"
+              << supervisor.getAnnualBonus() << '\n';
+    std::cout << "Updated monthly bonus: $"
+              << leader.getMonthlyBonus() << '\n';
 
     return 0;
 }
