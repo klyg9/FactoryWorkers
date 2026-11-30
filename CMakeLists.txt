@@ -7,4 +7,6 @@ add_executable(FactoryWorkers main.cpp
         Employee.cpp
         Employee.h
         ProductionWorker.cpp
-        ProductionWorker.h)
+        ProductionWorker.h
+        ShiftSupervisor.cpp
+        ShiftSupervisor.h)
