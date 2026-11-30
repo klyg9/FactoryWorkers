@@ -5,9 +5,12 @@
 #ifndef FACTORYWORKERS_EMPLOYEE_H
 #define FACTORYWORKERS_EMPLOYEE_H
 
-#include <string>
-#include <iostream>
+#include<string>
 
+// Invariant: Name, employee number, and hire date
+// cannot be empty or contain only spaces.
+// These rules must stay true after construction
+// and after any setter is called.
 class Employee {
 private:
     std::string name;
@@ -15,6 +18,8 @@ private:
     std::string hireDate;
 
 public:
+    // Keep your existing constructor, getters,
+    // setters, and print() declarations here.
     //Constructor
     Employee(const std::string& name,
         const std::string& employeeNumber,

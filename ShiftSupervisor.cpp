@@ -5,8 +5,7 @@
 #include <iomanip>
 
 // Check that salary and bonus are valid
-namespace {
-    double checkNonNegative(double value) {
+double ShiftSupervisor::checkNonNegative(double value) {
         if (!std::isfinite(value) || value < 0) {
             throw std::invalid_argument(
                 "Salary and bonus must be finite and nonnegative");
@@ -14,7 +13,6 @@ namespace {
 
         return value;
     }
-}
 
 // ShiftSupervisor constructor
 ShiftSupervisor::ShiftSupervisor(

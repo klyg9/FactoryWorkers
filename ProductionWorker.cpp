@@ -4,7 +4,7 @@
 #include <iostream>
 
 // Check that shift is 1 or 2
-int checkShift(int value) {
+int ProductionWorker::checkShift(int value) {
     if (value != 1 && value != 2) {
         throw std::invalid_argument(
             "Shift must be 1 or 2");
@@ -13,7 +13,7 @@ int checkShift(int value) {
 }
 
 // Check that hourly rate is valid
-double checkRate(double value) {
+double ProductionWorker::checkRate(double value) {
     if (!std::isfinite(value) || value < 0) {
         throw std::invalid_argument(
             "Hourly rate must be finite and nonnegative");
