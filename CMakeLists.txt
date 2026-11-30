@@ -5,4 +5,6 @@ set(CMAKE_CXX_STANDARD 11)
 
 add_executable(FactoryWorkers main.cpp
         Employee.cpp
-        Employee.h)
+        Employee.h
+        ProductionWorker.cpp
+        ProductionWorker.h)
