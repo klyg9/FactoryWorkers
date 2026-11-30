@@ -1,8 +1,8 @@
-
 #include <iostream>
 #include "Employee.h"
 #include "ProductionWorker.h"
 #include "ShiftSupervisor.h"
+#include "TeamLeader.h"
 
 int main() {
     // Test Employee
@@ -25,6 +25,14 @@ int main() {
 
     std::cout << "\n=== Shift Supervisor ===\n";
     supervisor.print();
+
+    // Test TeamLeader
+    TeamLeader leader(
+        "Alex Brown", "E104", "2025-01-20",
+        2, 25.00, 500.00, 20.00, 25.00);
+
+    std::cout << "\n=== Team Leader ===\n";
+    leader.print();
 
     return 0;
 }
